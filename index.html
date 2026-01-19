@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>พรรค CALL — สมัครคณะกรรมการสภานักเรียน</title>
+  <link rel="stylesheet" href="CSS/style.css">
+  <!-- ฟอน -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sarabun:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
+</head>
+<body>
+  
+  <!-- ส่วนหัว -->
+  <header>
+    <div class="container header-inner">
+      <div class="brand-block">
+        <h1 class="brand">พรรค CALL</h1>
+        <p class="slogan">CALL — Creative Action Listen Lead </p>
+      </div>
+      <!-- วางปุ่มนี้ภายใน .header-inner ข้างๆ .main-nav -->
+
+<!-- ปุ่มกด หนเ้าแรก นโยบาย สมาชิก -->
+
+<button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="เปิดเมนู">
+  <span class="hamburger" aria-hidden="true"></span>
+</button>
+
+      <nav id="main-nav" class="main-nav" role="navigation" aria-label="เมนูหลัก">
+        <button class="nav-btn btn outline" data-target="home" aria-controls="home">หน้าแรก</button>
+        <button class="nav-btn btn outline" data-target="policies" aria-controls="policies">นโยบาย</button>
+        <button class="nav-btn btn outline" data-target="members" aria-controls="members">รายชื่อสมาชิก</button>
+      </nav>
+    </div>
+  </header>
+
+
+ <!-- สไตด -->
+  
+ <main>
+    <section id="home" class="page-section" role="region" aria-labelledby="home-title">
+      <div class="container">
+        <h2 id="home-title" class="section-title">หน้าแรก</h2>
+
+        <div class="slider" aria-roledescription="carousel" aria-label="สไลด์ภาพกิจกรรม">
+          <div class="slides">
+            <div class="slide" data-index="0" aria-hidden="false">
+              <div class="placeholder-img">รูปที่ 1 (ตัวอย่าง)</div>
+            </div>
+            <div class="slide" data-index="1" aria-hidden="true">
+              <div class="placeholder-img">รูปที่ 2 (ตัวอย่าง)</div>
+            </div>
+            <div class="slide" data-index="2" aria-hidden="true">
+              <div class="placeholder-img">รูปที่ 3 (ตัวอย่าง)</div>
+            </div>
+            <div class="slide" data-index="3" aria-hidden="true">
+              <div class="placeholder-img">รูปที่ 4 (ตัวอย่าง)</div>
+            </div>
+          </div>
+          <div class="slider-controls" aria-hidden="false">
+            <button id="prev-slide" aria-label="ไปรูปก่อนหน้า">&larr;</button>
+            <button id="next-slide" aria-label="ไปรูปถัดไป">&rarr;</button>
+          </div>
+          <div class="slider-indicators" role="tablist" aria-label="ตัวชี้สไลด์"></div>
+        </div>
+
+        <div class="home-content">
+          <article class="ideology" aria-labelledby="ideology-title">
+            <h3 id="ideology-title">อุดมการณ์ของพรรค</h3>
+            <p>พรรค CALL มุ่งมั่นสร้างสภาพแวดล้อมโรงเรียนที่เป็นมิตร โปร่งใส และเปิดโอกาสให้นักเรียนมีส่วนร่วมทุกคน — ด้วยกิจกรรมที่มีคุณภาพ การสื่อสารที่ชัดเจน </p>
+            <ul>
+              <li>เปิดรับฟังความคิดเห็นจากนักเรียนทุกคน</li>
+              <li>พัฒนาและสนับสนุนทุกคนด้วยกิจกรรมที่ตอบโจทย์</li>
+            </ul>
+          </article>
+
+          <aside class="contact-social" aria-labelledby="contact-title">
+            <h3 id="contact-title">โซเชียลมีเดีย</h3>
+            <p>ข่าวสารและข้อมูลเพิ่มเติม</p>
+            <ul class="social-list">
+              <li><a href="https://www.instagram.com/pakcall.psc69?igsh=ZXdha2E4eWFtemlt" target="_blank" rel="noopener">Instagram</a></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- POLICIES -->
+    <section id="policies" class="page-section hidden" role="region" aria-labelledby="policies-title">
+      <div class="container">
+        <h2 id="policies-title" class="section-title">นโยบาย</h2>
+        <div class="policy-grid" id="policy-grid">
+          <!-- นโยบายจะถูกเติมด้วย JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- MEMBERS -->
+    <section id="members" class="page-section hidden" role="region" aria-labelledby="members-title">
+      <div class="container">
+        <h2 id="members-title" class="section-title">รายชื่อสมาชิกพรรค (25 คน)</h2>
+        <div class="members-grid" id="members-grid" aria-live="polite">
+          <!-- สมาชิกจะถูกเติมด้วย JS -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL (ใช้ร่วมกันสำหรับนโยบาย/รายละเอียดสมาชิก) -->
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close" aria-label="ปิด">✕</button>
+      <h3 id="modal-title"></h3>
+      <div id="modal-body"></div>
+    </div>
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+  </div>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>พรรค CALL — การเลือกตั้งคณะกรรมการสภานักเรียน </p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
